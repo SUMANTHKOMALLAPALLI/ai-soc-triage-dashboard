@@ -130,3 +130,36 @@ The testing process helped move the project from a basic dashboard toward a more
 ### Testing Results
 
 ![Prototype Testing and Improvement Summary](testing_results_visual.png)
+---
+
+## 🤖 Responsible AI
+
+AI in this project is used as an **assistant to the SOC analyst**, not as an autonomous decision-maker.
+
+### How AI Is Used
+
+The OpenAI API receives security-alert details and triage results and generates:
+
+- A short alert summary
+- Reasons the activity may be suspicious
+- Important evidence
+- Recommended investigation steps
+- A suggested disposition
+- Missing evidence or limitations
+
+### Human Oversight
+
+The AI does **not** automatically close alerts, block users, isolate endpoints, or perform remediation. The analyst reviews the available evidence and makes the final decision.
+
+### Privacy and Security
+
+- The prototype uses **synthetic security data**
+- No real customer or production security data is required for the demonstration
+- API credentials are stored using Streamlit secrets rather than directly in the source code
+- AI responses must be validated before being used for security decisions
+
+### Limitations
+
+AI can produce incomplete or incorrect conclusions. For this reason, the system clearly separates rule-based evidence from AI-generated recommendations and keeps a human analyst in the decision-making process.
+
+The project follows a **human-in-the-loop approach** designed to support safe and responsible use of AI in cybersecurity.
