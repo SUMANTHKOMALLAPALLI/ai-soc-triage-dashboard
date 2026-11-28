@@ -233,3 +233,14 @@ I learned how to design rule-based triage logic, calculate risk scores, process 
 User testing was also valuable because it showed me that a technically working application is not enough. The information must also be clear, easy to understand, and useful to the analyst.
 
 This project strengthened my interest in security automation and SOC engineering and gave me practical experience building an AI-assisted cybersecurity prototype.
+---
+
+## 🤖 AI Use Disclosure
+
+I used AI tools as development and writing assistants during this project.
+
+- **OpenAI API** – integrated into the application to generate AI-assisted SOC alert analysis and investigation recommendations.
+- **ChatGPT** – used to support brainstorming, code troubleshooting, documentation, UI improvements, and refinement of project content.
+- **Human Review** – all AI-generated outputs, code changes, and project content were reviewed and validated before being used.
+
+AI was used to support the project, but the final design decisions, implementation, testing, and project evaluation remained my responsibility.
