@@ -268,3 +268,26 @@ This project was developed as part of my MS Information Technology capstone.
 The project uses synthetic cybersecurity data for demonstration and testing. No production customer data or confidential organizational data was used.
 
 Special thanks to the participants who tested the prototype and provided feedback that helped improve the dashboard, alert-triage workflow, risk-score explanations, and overall usability.
+---
+
+## 📚 Sources
+
+1. Splunk. (2025). *State of Security 2025: The stronger, smarter SOC of the future.*
+
+2. World Economic Forum. (2025). *The Future of Jobs Report 2025.*
+
+3. Microsoft. (2025). *Microsoft Digital Defense Report 2025.*
+
+4. Verizon. (2025). *2025 Data Breach Investigations Report.*
+
+5. IBM. (2025). *Cost of a Data Breach Report 2025.*
+
+6. ISC2. (2025). *2025 ISC2 Cybersecurity Workforce Study.*
+
+7. CrowdStrike. (2025). *2025 Global Threat Report.*
+
+8. Palo Alto Networks Unit 42. (2025). *2025 Global Incident Response Report.*
+
+9. Google Cloud / Mandiant. (2025). *M-Trends 2025: Data, insights, and recommendations from the frontlines.*
+
+10. Autio, C., Schwartz, R., Dunietz, J., Jain, S., Stanley, M., Tabassi, E., Hall, P., & Roberts, K. (2024). *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1).* National Institute of Standards and Technology.
