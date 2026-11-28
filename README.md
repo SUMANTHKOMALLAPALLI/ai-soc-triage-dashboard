@@ -244,3 +244,27 @@ I used AI tools as development and writing assistants during this project.
 - **Human Review** – all AI-generated outputs, code changes, and project content were reviewed and validated before being used.
 
 AI was used to support the project, but the final design decisions, implementation, testing, and project evaluation remained my responsibility.
+---
+
+## 🙏 Credits
+
+This project was developed as part of my MS Information Technology capstone.
+
+### Project Development
+
+- **Developer:** Sumanth Komallapalli
+- **Project:** AI-Assisted SOC Intelligence Dashboard
+- **Program:** MS Information Technology
+
+### Technologies and Third-Party Tools
+
+- Python
+- Streamlit
+- Pandas
+- OpenAI API
+- GitHub
+- Streamlit Community Cloud
+
+The project uses synthetic cybersecurity data for demonstration and testing. No production customer data or confidential organizational data was used.
+
+Special thanks to the participants who tested the prototype and provided feedback that helped improve the dashboard, alert-triage workflow, risk-score explanations, and overall usability.
