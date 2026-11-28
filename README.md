@@ -201,3 +201,35 @@ Future improvements include:
 ### Adoption Path
 
 A production version could begin as an analyst-assistance tool with limited permissions. After testing and validation, additional integrations and automation could be introduced gradually while keeping human approval for high-impact actions.
+---
+
+## 👤 About Me
+
+I am an Information Technology graduate student with a strong interest in cybersecurity, SOC engineering, security automation, and AI-assisted security operations.
+
+**Target Role:** Security Automation / SOC Engineering
+
+### Skills Demonstrated in This Project
+
+- SOC alert investigation and triage
+- Python development
+- Streamlit application development
+- OpenAI API integration
+- Security automation concepts
+- Risk scoring and alert prioritization
+- JSON alert parsing
+- Data visualization
+- User testing and feedback analysis
+- Responsible AI and human-in-the-loop design
+
+## 📝 Reflection
+
+Building this project helped me understand how cybersecurity, automation, data analysis, and AI can work together in a Security Operations Center.
+
+At the beginning, my project focused mainly on security forecasting and dashboard visualization. As I received feedback and continued development, I expanded it into a more complete SOC investigation workflow.
+
+I learned how to design rule-based triage logic, calculate risk scores, process JSON security alerts, integrate an AI API, and present investigation results in a simple user interface. I also learned that AI should not be treated as a final decision-maker in cybersecurity. Analysts must validate the evidence and remain responsible for important security decisions.
+
+User testing was also valuable because it showed me that a technically working application is not enough. The information must also be clear, easy to understand, and useful to the analyst.
+
+This project strengthened my interest in security automation and SOC engineering and gave me practical experience building an AI-assisted cybersecurity prototype.
