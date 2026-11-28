@@ -84,3 +84,17 @@ A key design decision was to keep the **human analyst in control**. AI provides 
 ### Design Tradeoff
 
 The current prototype uses **synthetic security data and selected rule-based indicators** instead of connecting directly to production SIEM and EDR systems. This allowed me to demonstrate the workflow safely while avoiding exposure of real organizational security data.
+---
+
+## 🖥️ See It in Action
+
+### Main Dashboard
+
+The dashboard provides a central view of security intelligence, forecasting, anomaly detection, application risk, and SOC alert triage.
+
+![AI-Assisted SOC Intelligence Dashboard](dashboard%20.png)
+### Automated SOC Alert Triage
+
+The alert triage workflow extracts investigation evidence, calculates a risk score, identifies suspicious indicators, and recommends investigation steps.
+
+![PowerShell Alert Triage](power%20shell.png)
