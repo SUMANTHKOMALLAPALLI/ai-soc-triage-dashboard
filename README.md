@@ -1,0 +1,86 @@
+# 🛡️ AI-Assisted SOC Intelligence Dashboard
+
+### MS Information Technology Capstone Project
+
+🚀 **[Try the Live Application](https://sumanth-ai-soc-dashboard.streamlit.app/)**
+
+💻 **[View Source Code](https://github.com/SUMANTHKOMALLAPALLI/ai-soc-triage-dashboard)**
+
+> An AI-assisted cybersecurity dashboard designed to help SOC analysts prioritize alerts, understand suspicious activity, and make faster investigation decisions.
+
+---
+
+## 👋 Project Overview
+
+The **AI-Assisted SOC Intelligence Dashboard** is a capstone project designed to support Security Operations Center analysts during alert investigation and prioritization.
+
+The platform combines cybersecurity analytics, automated risk scoring, security alert triage, and AI-assisted analysis in one dashboard. Analysts can review incident forecasts, traffic anomalies, at-risk applications, and upload security alerts in JSON format for investigation.
+
+The system extracts important alert details such as severity, user, host, IP addresses, process, and command-line activity. It then identifies suspicious indicators, calculates a risk score, recommends investigation steps, and uses the **OpenAI API** to generate a short SOC-style analysis.
+
+The AI is designed to **assist the analyst rather than replace them**. The final security decision remains with the human analyst.
+
+**My Role:** I designed and developed the application, created the SOC triage logic, integrated the OpenAI API, improved the user interface, tested the prototype with users, and refined the application based on feedback.
+
+**Target Role:** Security Automation / SOC Engineering
+---
+
+## 🚨 Problem Worth Solving
+
+Security Operations Center teams receive large numbers of alerts every day, and many of them turn out to be false positives. This makes it difficult for analysts to quickly identify which alerts require immediate investigation.
+
+According to Splunk's *State of Security 2025*, **59% of security teams say they have too many alerts, 55% report too many false positives, and 57% lose valuable investigation time because of data-management gaps**.
+
+My project addresses this problem by bringing alert details, risk scoring, suspicious indicators, recommended investigation steps, and AI-assisted analysis into one dashboard. The goal is to help analysts prioritize alerts faster while keeping the final security decision with the human analyst.
+
+**Business value:** Reduce repetitive manual triage, improve alert prioritization, and help analysts spend more time investigating higher-risk activity.
+---
+
+## 📈 Why Now: Cybersecurity and AI Landscape
+
+Cybersecurity teams are under pressure from increasing alert volumes, complex threats, and limited analyst time. At the same time, AI is becoming an important part of modern security operations.
+
+The World Economic Forum's *Future of Jobs Report 2025* ranks **AI and big data as the fastest-growing skill area**, followed by **networks and cybersecurity**. This shows strong demand for professionals who can combine security knowledge with automation and AI.
+
+Splunk's *State of Security 2025* found that **59% of security teams have too many alerts**, while **59% also reported moderate or significant SOC efficiency improvements from AI**.
+
+Microsoft's *Digital Defense Report 2025* also highlights AI as both a defensive tool and a security risk, with defenders using AI for threat analysis, faster response, and automation.
+
+This makes AI-assisted SOC automation especially relevant now. My project demonstrates how AI can support analysts while keeping human review and decision-making in the workflow.
+---
+
+## 🏗️ How I Built It
+
+I built the dashboard as a lightweight cybersecurity prototype using **Python and Streamlit**. The application combines security analytics, rule-based SOC triage, and AI-assisted investigation.
+
+### Tech Stack
+
+- **Python** – application logic and security analysis
+- **Streamlit** – web dashboard and user interface
+- **Pandas** – security data processing
+- **JSON** – security alert upload and parsing
+- **OpenAI API** – AI-assisted SOC alert analysis
+- **GitHub** – source-code management
+- **Streamlit Community Cloud** – application hosting
+
+### Security Alert Workflow
+
+```mermaid
+flowchart LR
+    A[Security Alert] --> B[Parse Alert Details]
+    B --> C[Rule-Based SOC Triage]
+    C --> D[Risk Score & Indicators]
+    D --> E[OpenAI API Analysis]
+    E --> F[Investigation Recommendations]
+    F --> G[Human Analyst Decision]
+```
+
+The system first extracts alert information such as severity, host, user, IP addresses, process, and command line. Rule-based logic then identifies suspicious indicators and calculates a risk score.
+
+The alert information and triage results can then be sent to the **OpenAI API**, which generates a SOC-style summary and recommended investigation steps.
+
+A key design decision was to keep the **human analyst in control**. AI provides investigation support, but it does not automatically close alerts, isolate systems, or make the final security decision.
+
+### Design Tradeoff
+
+The current prototype uses **synthetic security data and selected rule-based indicators** instead of connecting directly to production SIEM and EDR systems. This allowed me to demonstrate the workflow safely while avoiding exposure of real organizational security data.
