@@ -127,3 +127,6 @@ Based on this feedback, I:
 - Improved navigation, About Us, Contact Us, and the overall user interface
 
 The testing process helped move the project from a basic dashboard toward a more practical SOC investigation workflow.
+### Testing Results
+
+![Prototype Testing and Improvement Summary](testing_results_visual.png)
