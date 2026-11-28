@@ -163,3 +163,41 @@ The AI does **not** automatically close alerts, block users, isolate endpoints, 
 AI can produce incomplete or incorrect conclusions. For this reason, the system clearly separates rule-based evidence from AI-generated recommendations and keeps a human analyst in the decision-making process.
 
 The project follows a **human-in-the-loop approach** designed to support safe and responsible use of AI in cybersecurity.
+---
+
+## 💼 Business Impact & What’s Next
+
+The goal of this project is to help SOC teams reduce repetitive alert-triage work and focus analyst time on higher-risk activity.
+
+### Potential Business Value
+
+- Faster initial alert review
+- Better alert prioritization
+- More consistent investigation steps
+- Reduced repetitive manual triage
+- Clearer analyst decision support
+- Improved use of AI without removing human oversight
+
+### Current Limitations
+
+- Uses synthetic security data
+- Uses selected rule-based indicators
+- No live SIEM or EDR integration
+- No live threat-intelligence enrichment
+- No machine-learning anomaly detection
+- AI responses still require analyst validation
+
+### Next Version
+
+Future improvements include:
+
+- Splunk and Microsoft Sentinel integration
+- CrowdStrike and Microsoft Defender enrichment
+- Threat-intelligence lookups for IPs, domains, and hashes
+- Real-time alert ingestion
+- Machine-learning anomaly detection
+- Expanded automated investigation workflows
+
+### Adoption Path
+
+A production version could begin as an analyst-assistance tool with limited permissions. After testing and validation, additional integrations and automation could be introduced gradually while keeping human approval for high-impact actions.
