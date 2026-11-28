@@ -98,3 +98,32 @@ The dashboard provides a central view of security intelligence, forecasting, ano
 The alert triage workflow extracts investigation evidence, calculates a risk score, identifies suspicious indicators, and recommends investigation steps.
 
 ![PowerShell Alert Triage](power%20shell.png)
+---
+
+## ✅ Proof It Works
+
+I tested the prototype with **five participants** from different technical backgrounds, including a SOC Analyst, Network/IT Engineer, Computer Science student, Salesforce IT Systems Analyst, and Cloud Security Engineer.
+
+### What I Learned
+
+Users found the dashboard easy to understand, but they also identified areas that needed improvement:
+
+- Make charts easier to interpret
+- Explain risk scores more clearly
+- Provide more investigation context
+- Improve navigation and overall usability
+
+### Improvements Made
+
+Based on this feedback, I:
+
+- Improved the incident trend visualization
+- Corrected the risk-trend logic
+- Added explanations for risk scores
+- Added JSON security-alert upload and automated triage
+- Added suspicious-indicator detection and investigation steps
+- Added analyst disposition options
+- Integrated AI-assisted alert analysis
+- Improved navigation, About Us, Contact Us, and the overall user interface
+
+The testing process helped move the project from a basic dashboard toward a more practical SOC investigation workflow.
