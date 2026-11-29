@@ -87,6 +87,11 @@ The current prototype uses **synthetic security data and selected rule-based ind
 ---
 
 ## 🖥️ See It in Action
+### 🎥 Project Demo Video
+
+Watch this narrated walkthrough of the AI-Assisted SOC Intelligence Dashboard, demonstrating its key features, automated alert triage, risk scoring, and AI-assisted investigation.
+
+[▶️ Watch the Project Demo on YouTube (3:54)](https://youtu.be/ysZSdeokDeQ)
 
 ### Main Dashboard
 
