@@ -272,22 +272,32 @@ Special thanks to the participants who tested the prototype and provided feedbac
 
 ## 📚 Sources
 
-1. Splunk. (2025). *State of Security 2025: The stronger, smarter SOC of the future.*
+1. Splunk. (2025). *State of Security 2025: The stronger, smarter SOC of the future.*  
+   https://www.splunk.com/en_us/campaigns/state-of-security.html
 
-2. World Economic Forum. (2025). *The Future of Jobs Report 2025.*
+2. World Economic Forum. (2025). *The Future of Jobs Report 2025.*  
+   https://www.weforum.org/publications/the-future-of-jobs-report-2025
 
-3. Microsoft. (2025). *Microsoft Digital Defense Report 2025.*
+3. Microsoft. (2025). *Microsoft Digital Defense Report 2025.*  
+   https://www.microsoft.com/en-us/corporate-responsibility/cybersecurity/microsoft-digital-defense-report-2025/
 
-4. Verizon. (2025). *2025 Data Breach Investigations Report.*
+4. Verizon. (2025). *2025 Data Breach Investigations Report.*  
+   https://www.verizon.com/business/resources/reports/
 
-5. IBM. (2025). *Cost of a Data Breach Report 2025.*
+5. IBM. (2025). *Cost of a Data Breach Report 2025.*  
+   https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai
 
-6. ISC2. (2025). *2025 ISC2 Cybersecurity Workforce Study.*
+6. ISC2. (2025). *2025 ISC2 Cybersecurity Workforce Study.*  
+   https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study
 
-7. CrowdStrike. (2025). *2025 Global Threat Report.*
+7. CrowdStrike. (2025). *2025 Global Threat Report.*  
+   https://www.crowdstrike.com/en-us/press-releases/crowdstrike-releases-2025-global-threat-report/
 
-8. Palo Alto Networks Unit 42. (2025). *2025 Global Incident Response Report.*
+8. Palo Alto Networks Unit 42. (2025). *2025 Global Incident Response Report.*  
+   https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report-2025
 
-9. Google Cloud / Mandiant. (2025). *M-Trends 2025: Data, insights, and recommendations from the frontlines.*
+9. Google Cloud / Mandiant. (2025). *M-Trends 2025: Data, insights, and recommendations from the frontlines.*  
+   https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2025
 
-10. Autio, C., Schwartz, R., Dunietz, J., Jain, S., Stanley, M., Tabassi, E., Hall, P., & Roberts, K. (2024). *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1).* National Institute of Standards and Technology.
+10. Autio, C., Schwartz, R., Dunietz, J., Jain, S., Stanley, M., Tabassi, E., Hall, P., & Roberts, K. (2024). *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1).* National Institute of Standards and Technology.  
+    https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
