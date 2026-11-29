@@ -48,6 +48,11 @@ Microsoft's *Digital Defense Report 2025* also highlights AI as both a defensive
 
 This makes AI-assisted SOC automation especially relevant now. My project demonstrates how AI can support analysts while keeping human review and decision-making in the workflow.
 ---
+### SOC Market Statistics
+
+![SOC Market Statistics](soc_market_statistics.png)
+
+*Source: Splunk, State of Security 2025.*
 
 ## 🏗️ How I Built It
 
