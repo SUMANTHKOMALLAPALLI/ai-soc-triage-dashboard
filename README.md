@@ -48,6 +48,13 @@ Microsoft's *Digital Defense Report 2025* also highlights AI as both a defensive
 
 This makes AI-assisted SOC automation especially relevant now. My project demonstrates how AI can support analysts while keeping human review and decision-making in the workflow.
 ---
+### Existing Solutions and Market Gap
+
+Enterprise platforms such as Splunk SOAR and Microsoft Sentinel provide advanced security automation and investigation capabilities. However, implementing and maintaining these platforms requires integration, configuration, and technical expertise.
+
+My project demonstrates a lightweight approach that combines risk scoring, predictive security analytics, and AI-assisted alert investigation in a single interface. It is designed to complement existing security platforms rather than replace them.
+
+Market references: [Splunk SOAR](https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html) and [Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/automation/automation).
 ### SOC Market Statistics
 
 ![SOC Market Statistics](soc_market_statistics.png)
