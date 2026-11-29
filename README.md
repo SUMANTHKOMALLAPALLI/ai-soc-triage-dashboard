@@ -153,6 +153,18 @@ The testing process helped move the project from a basic dashboard toward a more
 
 AI in this project is used as an **assistant to the SOC analyst**, not as an autonomous decision-maker.
 
+### AI Standards and Risk Management
+
+The project's human oversight and risk-management approach is informed by the NIST AI Risk Management Framework and its Generative AI Profile (2024).
+
+AI-generated recommendations may contain bias, incorrect conclusions, or incomplete information. Analysts must independently validate the evidence before making security decisions.
+
+Users should avoid uploading confidential information, personal data, credentials, or production security logs to this public prototype.
+
+Formal AI bias testing, security validation, and compliance assessment are planned for future versions.
+
+Reference: [NIST Generative AI Risk Management Profile](https://doi.org/10.6028/NIST.AI.600-1)
+
 ### How AI Is Used
 
 The OpenAI API receives security-alert details and triage results and generates:
