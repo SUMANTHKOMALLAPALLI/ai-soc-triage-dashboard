@@ -226,6 +226,22 @@ Future improvements include:
 - Real-time alert ingestion
 - Machine-learning anomaly detection
 - Expanded automated investigation workflows
+- 
+### Operational Costs
+
+The current prototype uses free Streamlit Community Cloud hosting, open-source Python libraries, and a usage-based OpenAI API.
+
+A production deployment would include costs for:
+
+- Cloud hosting and infrastructure
+- AI API usage based on alert volume
+- Security data storage and retention
+- SIEM and EDR integrations
+- Application monitoring and maintenance
+
+The proposed approach is to start with a small SOC pilot, measure investigation time savings, evaluate AI accuracy, and gradually expand based on business value.
+
+Actual production costs and return on investment have not yet been measured.
 
 ### Adoption Path
 
